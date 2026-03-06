@@ -1,6 +1,6 @@
 # Deploying Your AI Agent to Amazon Bedrock AgentCore Runtime — The Playbook
 
-> **Part 2** of [The Coconut Build](#). In Part 1, we explored *why* AgentCore keeps your source code private. Now let's build.
+> **In https://medium.com/@raji-krishnamoorthy/natures-guide-to-deploying-ai-agents-on-aws-0319d169724e, we explored *why* AgentCore keeps your source code private. Now let's build.
 
 ---
 
